@@ -1,0 +1,179 @@
+/* Resume.css - Super Attractive Version */
+
+
+.resume {
+  padding: 1rem 2rem; /* Even more vertical padding for presence */
+  /* More complex background gradient for depth and subtle motion */
+  background: radial-gradient(circle at top left, #e3f2fd, #f7f9fc 70%); 
+  color: #1e293b;
+  text-align: center;
+  position: relative;
+  overflow: hidden; /* Crucial for managing shadows and animations */
+  /* Add a subtle background pattern for texture */
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2390cdf4' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM6 14v-4h-2v4H0v2h2v4h2v-4h2v-2zm0 20v-4h-2v4H0v2h2v4h2v-4h2v-2zm0 20v-4h-2v4H0v2h2v4h2v-4h2v-2zM24 2v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM42 2v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM12 8v-4h-2v4H6v2h2v4h2v-4h2v-2zm0 20v-4h-2v4H6v2h2v4h2v-4h2v-2zm0 20v-4h-2v4H6v2h2v4h2v-4h2v-2zM30 8v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM48 8v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm-6-48v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0 20v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-size: 50px 60px;
+  background-attachment: fixed; /* Makes the pattern subtle and non-scrolling */
+}
+
+.resume-title {
+  font-size: 2rem; /* Even larger, more commanding title */
+  margin-bottom: 1rem; /* More space below */
+  color: #51321B;
+  font-weight: 800; /* Extra bold */
+  letter-spacing: -0.04em; /* Tighter for a modern punch */
+  /* More complex text shadow for depth */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1), 
+               -1px -1px 2px rgba(255, 255, 255, 0.5); 
+  animation: fadeInDown 1.2s ease-out forwards; /* Longer animation */
+  opacity: 0; /* Start hidden for animation */
+}
+
+.resume-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem; /* Increased gap */
+  max-width: 1100px; /* Slightly narrower to emphasize height */
+  margin: 0 auto;
+  padding: 1rem 2.5rem; /* Increased padding */
+  background-color: rgba(255, 255, 255, 0.95); /* Slightly transparent white for background pattern to show through */
+  border-radius: 1.25rem; /* More rounded corners for a softer feel */
+  /* Multi-layered, softer box shadow for maximum depth and float */
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15), 
+              0 10px 15px rgba(0, 0, 0, 0.08); 
+  animation: fadeInUp 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; /* Smoother, longer animation */
+  opacity: 0; /* Start hidden for animation */
+  border: 1px solid rgba(255, 255, 255, 0.8); /* Subtle light border */
+}
+
+.resume-button {
+  background: linear-gradient(45deg, #55321c, #2D150A); /* Gradient button */
+  color: white;
+  padding: 1.1rem 3rem; /* Even larger padding */
+  font-size: 1.2rem; /* Larger font */
+  font-weight: 700; /* Bolder */
+  border-radius: 2rem; /* Pill shape for button */
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smoother transition */
+  box-shadow: 0 8px 20px #997869; /* Stronger blue shadow */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem; /* More space for potential icon */
+  letter-spacing: 0.05em; /* Slight letter spacing for button text */
+  border: none; /* Ensure no default button border */
+}
+
+.resume-button:hover {
+  background: linear-gradient(45deg, #51321B, #7B5E47); /* Darker gradient on hover */
+  transform: translateY(-5px) scale(1.08); /* More pronounced lift and scale */
+  box-shadow: 0 12px 25px #7B5E47; /* Stronger shadow on hover */
+}
+
+.resume-embed {
+  width: 100%;
+  max-width: 950px; /* Slightly wider embed */
+  height: 750px; /* Increased height for maximum viewing pleasure */
+  border: none;
+  border-radius: 1rem; /* Consistent border-radius */
+  /* Refined, softer shadow for the embedded PDF */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1),
+              0 5px 10px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  background-color: #e2e8f0;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Add transition for hover */
+}
+
+.resume-embed:hover {
+  transform: translateY(-5px); /* Slight lift on hover */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15),
+              0 8px 15px rgba(0, 0, 0, 0.08); /* More pronounced shadow on hover */
+}
+
+
+/* Animations (Re-using and refining existing ones) */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px); /* Deeper starting point */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px); /* Deeper starting point */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments (further refined) */
+@media (max-width: 1200px) {
+  .resume-container {
+    max-width: 900px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .resume-title {
+    font-size: 3rem;
+  }
+  .resume-container {
+    padding: 3rem 2rem;
+    gap: 3rem;
+  }
+  .resume-embed {
+    height: 650px;
+  }
+}
+
+@media (max-width: 768px) {
+  .resume {
+    padding: 1rem 1rem;
+  }
+  .resume-title {
+    font-size: 2.25rem;
+    margin-bottom: 3rem;
+  }
+  .resume-container {
+    padding: 2.5rem 1.5rem;
+    gap: 2.5rem;
+  }
+  .resume-button {
+    padding: 0.9rem 2.2rem;
+    font-size: 1.05rem;
+  }
+  .resume-embed {
+    height: 550px;
+    width: 95%;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume {
+    padding: 4rem 1rem;
+  }
+  .resume-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  .resume-container {
+    padding: 1.5rem 1rem;
+    gap: 2rem;
+  }
+  .resume-button {
+    padding: 0.8rem 1.8rem;
+    font-size: 0.95rem;
+  }
+  .resume-embed {
+    height: 450px;
+    width: 100%;
+    border-radius: 0.75rem; /* Smaller border radius for mobile */
+  }
+}

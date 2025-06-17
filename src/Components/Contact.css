@@ -1,0 +1,96 @@
+.contact{
+    margin: 80px auto;
+    max-width: 90%;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+}
+
+.contact-col{
+    flex-basis: 48%;
+    
+    color: #000000;
+
+}
+.contact-col h3{
+    color: #251515;
+    font-weight: 700;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.contact-col h3 img{
+    width: 35px;
+    margin-left: 10px;
+}
+
+.contact-col p{
+    max-width: 450px;
+    list-style: 0.3;
+}
+.contact-col ul li{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+.contact-col ul li img{
+    width: 25px;
+    margin-right: 10px;
+}
+
+.contact form input, .contact form textarea{
+    display: block;
+    width: 100%;
+    background:rgb(231, 227, 224); /* this is clr inside the box in contact   */
+    padding: 15px;
+    border: 0;
+    outline: 0;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    resize: none;
+}
+.contact-col span{
+    display: block;
+    margin: 20px 0;
+    
+}
+.cont {
+  font-size: 2.5rem;
+  color: #1e1e1e;
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#contact {
+  scroll-margin-top: 100px; /* match or slightly more than your navbar height */
+}
+
+
+/* Optional underline effect */
+.cont::after {
+  content: '';
+  width: 60px;
+  height: 4px;
+  background-color: #7B5E47; /* accent color */
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+
+@media (max-width:800px){
+.contact{
+    display: block;
+    margin-top: -1px;
+}
+.contact-col{
+    padding: 20px;
+    margin-top: -20px;
+}
+}

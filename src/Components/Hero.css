@@ -1,0 +1,209 @@
+/* Hero.css */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90vh; /* Full viewport height for large screens */
+  background: linear-gradient(to right, #3F2413, #2D150A); /* Deep blue gradient */
+  color: white;
+  text-align: center;
+  padding: 3rem 2rem; /* Increased padding for better aesthetics */
+  overflow: hidden; /* Ensures no content spills out */
+  position: relative; /* For potential background patterns or effects */
+}
+
+/* Optional: Add a subtle background pattern for texture */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'%3E%3Cpath d='M0 40L40 0H20L0 20v20zm40 0V20L20 40h20zm10.74-33.37l-2.83-2.83-1.41 1.41 2.83 2.83 1.41-1.41zm-9.35-9.35l-2.83-2.83-1.41 1.41 2.83 2.83 1.41-1.41zm-9.35-9.35l-2.83-2.83-1.41 1.41 2.83 2.83 1.41-1.41zm-9.35-9.35l-2.83-2.83-1.41 1.41 2.83 2.83 1.41-1.41zm-9.35-9.35l-2.83-2.83-1.41 1.41 2.83 2.83 1.41-1.41zm-9.35-9.35l-2.83-2.83-1.41 1.41 2.83 2.83 1.41-1.41zM28.25 7.07l-1.41-1.41-2.83 2.83 1.41 1.41 2.83-2.83zm9.35-9.35l-1.41-1.41-2.83 2.83 1.41 1.41 2.83-2.83zm9.35-9.35l-1.41-1.41-2.83 2.83 1.41 1.41 2.83-2.83zm9.35-9.35l-1.41-1.41-2.83 2.83 1.41 1.41 2.83-2.83zm9.35-9.35l-1.41-1.41-2.83 2.83 1.41 1.41 2.83-2.83zm9.35-9.35l-1.41-1.41-2.83 2.83 1.41 1.41 2.83-2.83zM.63 28.25l1.41-1.41 2.83 2.83-1.41 1.41-2.83-2.83z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-size: 40px 40px;
+  opacity: 0.1; /* Very subtle */
+  z-index: 1; /* Below content */
+}
+
+
+.hero-content {
+  z-index: 2; /* Ensure content is above pattern */
+  animation: fadeInScale 1.5s ease-out forwards; /* Smooth entry animation */
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.hero-content h1 {
+  font-size: 4rem; /* Larger, bolder heading */
+  margin-bottom: 0.8rem;
+  font-weight: 800; /* Extra bold */
+  letter-spacing: -0.05em; /* Tighter letter spacing */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Subtle shadow for depth */
+}
+
+.hero-content h1 span {
+  color: #AF9880; /* Light blue accent */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Match shadow */
+}
+
+.hero-content h2 {
+  font-size: 2.5rem; /* Larger subheading */
+  margin-bottom: 1.5rem;
+  color: #B8A68E; /* Slightly lighter blue-gray */
+  font-weight: 600;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content p {
+  font-size: 1.3rem; /* Larger paragraph text */
+  max-width: 750px; /* Wider text line for readability */
+  margin: 0 auto 2.5rem auto; /* More space below paragraph */
+  line-height: 1.6;
+  color: #ffffff; /* Soft white color */
+}
+
+.hero-buttons {
+  display: flex; /* Ensures buttons are side-by-side */
+  justify-content: center;
+  flex-wrap: wrap; /* Allows buttons to wrap on smaller screens */
+  gap: 1.5rem; /* Space between buttons */
+}
+
+.hero-buttons .btn {
+  padding: 1rem 2.2rem; /* Larger padding for clickability */
+  font-size: 1.1rem; /* Slightly larger button font */
+  border: none;
+  border-radius: 50px; /* Pill shape for buttons */
+  background-color: #B8A68E; /* Primary blue button */
+  color: #0f172a; /* Dark text for contrast */
+  text-decoration: none;
+  font-weight: 700; /* Bolder text */
+  transition: all 0.3s ease-in-out; /* Smooth transition for all properties */
+  box-shadow: 0 5px 15px #B8A68E; /* Blue shadow */
+  text-transform: uppercase; /* Uppercase text */
+  letter-spacing: 0.05em; /* Subtle letter spacing */
+}
+
+.hero-buttons .btn-secondary {
+  background-color: #B8A68E; /* Secondary grey button */
+  color: #0f172a;
+  box-shadow: 0 5px 15px #291309; /* Grey shadow */
+}
+
+.hero-buttons .btn:hover {
+  background-color: #291309; /* Darker blue on hover */
+  transform: translateY(-5px) scale(1.05); /* Lift and slight scale on hover */
+  color: #ffffff;
+  box-shadow: 0 8px 20px #7B6E5B; /* Stronger blue shadow on hover */
+}
+
+.hero-buttons .btn-secondary:hover {
+  background-color: #291309; /* Lighter grey on hover */
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(203, 213, 225, 0.5); /* Stronger grey shadow on hover */
+}
+
+/* --- Media Queries --- */
+
+/* For screens smaller than 1024px (e.g., larger tablets, small laptops) */
+@media (max-width: 1024px) {
+  .hero-content h1 {
+    font-size: 3.5rem;
+  }
+  .hero-content h2 {
+    font-size: 2.2rem;
+  }
+  .hero-content p {
+    font-size: 1.15rem;
+    max-width: 650px;
+  }
+  .hero-buttons .btn {
+    padding: 0.9rem 2rem;
+    font-size: 1.05rem;
+  }
+}
+
+/* For screens smaller than 768px (e.g., tablets and larger phones) */
+@media (max-width: 768px) {
+  .hero {
+    height: 80vh; /* Slightly reduce height on tablets */
+    padding: 2.5rem 1.5rem;
+  }
+  .hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.6rem;
+  }
+  .hero-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+    max-width: 500px;
+    margin: 0 auto 2rem auto;
+  }
+  .hero-buttons {
+    flex-direction: column; /* Stack buttons vertically */
+    gap: 1rem; /* Adjust gap for vertical stacking */
+    align-items: center;
+  }
+  .hero-buttons .btn {
+    width: 80%; /* Make buttons wider when stacked */
+    max-width: 250px; /* Max width for stacked buttons */
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+/* For screens smaller than 480px (e.g., most mobile phones) */
+@media (max-width: 480px) {
+  .hero {
+    height: 70vh;
+    padding: 2rem 1rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: normal;
+  }
+
+  .hero-content h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+    max-width: 90%;
+    margin: 0 auto 1.5rem auto;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center; /* ✅ Centers children horizontally */
+  }
+
+  .hero-buttons .btn {
+    width: 60%;
+    max-width: 220px;
+    padding: 10px 10px;
+    font-size: 0.9rem;
+    margin: 0 auto; /* ✅ Fallback centering */
+  }
+}
+
+/* Animation for initial load */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
