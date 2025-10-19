@@ -1,8 +1,6 @@
-/* Resume.css - Super Attractive Version */
-
 
 .resume {
-  padding: 1rem 2rem; /* Even more vertical padding for presence */
+  padding: 1rem 2rem; /* even more vertical padding for presence */
   /* More complex background gradient for depth and subtle motion */
   background: radial-gradient(circle at top left, #e3f2fd, #f7f9fc 70%); 
   color: #1e293b;
@@ -71,7 +69,7 @@
 
 .resume-embed {
   width: 100%;
-  max-width: 950px; /* Slightly wider embed */
+  max-width: 900px; /* Slightly wider embed */
   height: 750px; /* Increased height for maximum viewing pleasure */
   border: none;
   border-radius: 1rem; /* Consistent border-radius */

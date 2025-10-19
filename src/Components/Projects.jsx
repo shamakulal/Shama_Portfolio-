@@ -10,7 +10,7 @@ const projects = [
     name: "Women's Wealth Hub",
     tech: 'React, HTML, CSS',
     description: 'Empowers women to take control of their financial future, fostering independence and confidence.',
-    github: '',
+    github: 'https://github.com/shamakulal/Women-s-Wealth-Hub/tree/main',
     live: 'https://exquisite-faun-000e7a.netlify.app/',
     thumbnail: expense
   },
@@ -27,7 +27,7 @@ const projects = [
     name: 'Company Website',
     tech: 'HTML, CSS, JavaScript, React',
     description: 'Developed a dynamic company website integrating photography, hotel booking, and tourism services.',
-    github: 'https://github.com/shamakulal/company_website',
+    github: 'https://github.com/shamakulal/company_website/tree/main',
     live: 'https://66ed293ee165410aab2fa3be--sparkling-tapioca-697f21.netlify.app/',
     thumbnail: web
   },

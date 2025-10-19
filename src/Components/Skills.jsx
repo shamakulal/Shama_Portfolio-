@@ -7,7 +7,7 @@ import reactIcon from '../assets/skills/react.png';
 import jsIcon from '../assets/skills/javascript.png';
 import nodeIcon from '../assets/skills/node.png';
 import javaIcon from '../assets/skills/java.png';
-import pythonIcon from '../assets/skills/php.png';
+import pythonIcon from '../assets/skills/python.png';
 
 const Skills = () => {
   const allSkills = [

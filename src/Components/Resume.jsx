@@ -1,7 +1,7 @@
 // Resume.jsx
 import React from 'react';
 import './Resume.css';
-import resumePDF from '../assets/resume.pdf';
+import resumePDF from '../assets/shama_Resume01.pdf';
 
 const Resume = () => {
   return (

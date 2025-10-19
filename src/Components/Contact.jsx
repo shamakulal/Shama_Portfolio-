@@ -2,7 +2,7 @@ import React from "react";
 import "./Contact.css";
 import msg_icon from "../assets/msg_icon.png";
 import mail_icon from "../assets/mail_icon.png";
-import phone_icon from "../assets/phone_icon.png";
+
 import location_icon from "../assets/location_icon.png";
 import linkin_icon from "../assets/linkedin_icon.png";
 import github_icon from "../assets/github_icon.png";
@@ -52,10 +52,7 @@ const Contact = () => {
               <img src={mail_icon} alt="" />
               Shamakulal10@gmail.com
             </li>
-            <li>
-              <img src={phone_icon} alt="" />
-              +91 - 7411297973
-            </li>
+            
 
             <li>
               <a
