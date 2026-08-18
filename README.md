@@ -4,7 +4,7 @@ A modern, responsive portfolio website built using React, HTML5, CSS3, and JavaS
 
 🚀 Live Demo
 
-🔗 https://genuine-fenglisu-2e17e3.netlify.app/
+🔗 https://porfolio-shama.netlify.app/
 
 🧑‍💻 About the Project
 
